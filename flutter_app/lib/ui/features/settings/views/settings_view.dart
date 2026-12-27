@@ -223,6 +223,7 @@ class _SettingsViewState extends State<SettingsView> {
                       leading: const Icon(Icons.school_outlined),
                       title: const Text('ErManower JEE Tutor'),
                       subtitle: const Text(
+                        'Built by Manower Labs (manowerlabs.com) • Hyderabad\n'
                         'Flutter & Dart multi-platform client for Android, iOS, '
                         'Windows, macOS, Linux, and Web.',
                       ),
